@@ -1,0 +1,22 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+client_secret*.json
+youtube-apikey.txt
+*.token
+token*.json
+youtube.json
+studio_data/
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Build output
+youtube-automation-studio
+youtube-automation-studio.exe
+*.mp4
+*.srt
+templates/
+target/
